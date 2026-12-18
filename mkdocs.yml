@@ -16,6 +16,10 @@ nav:
       - Archive: archive.md
       # BEGIN AUTO-GENERATED WEEKLY NAV
       - "2026":
+          - "December":
+              - "17 December 2026": weeks/2026-12-17.md
+              - "10 December 2026": weeks/2026-12-10.md
+              - "3 December 2026": weeks/2026-12-03.md
           - "November":
               - "26 November 2026": weeks/2026-11-26.md
               - "19 November 2026": weeks/2026-11-19.md
