@@ -10,6 +10,9 @@ Each entry summarizes publications released during the **seven-day period leadin
 
 ## 2026
 
+- **[Week ending 24 December 2026](weeks/2026-12-24.md)**  
+  *(Literature published 18 December - 24 December 2026)*
+
 - **[Week ending 17 December 2026](weeks/2026-12-17.md)**  
   *(Literature published 11 December - 17 December 2026)*
 
